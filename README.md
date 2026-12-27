@@ -1,21 +1,21 @@
 # Breath of Death VII: The Beginning 简体中文汉化补丁
 
-**v1.0.0 正式首发｜Steam Windows 原版**
+**v1.0.1 文档修订版｜Steam Windows 原版**
 
 本项目为《Breath of Death VII: The Beginning》非官方简体中文汉化补丁（不适用于重制版 Reanimated）。游戏需由玩家通过合法渠道取得。补丁保留原配音、音乐、原始剧情和游戏逻辑。
 
 ## 下载
 
-- [v1.0.0 正式发布](https://github.com/newbility/Breath_of_Death_VII_CN/releases/tag/v1.0.0)
-- [汉化补丁 ZIP](https://github.com/newbility/Breath_of_Death_VII_CN/releases/download/v1.0.0/BOD7_zh-Hans_1.0.0_Steam_25887.zip)
-- [SHA-256 校验文件](https://github.com/newbility/Breath_of_Death_VII_CN/releases/download/v1.0.0/BOD7_zh-Hans_1.0.0_Steam_25887.zip.sha256)
+- [v1.0.1 文档修订版](https://github.com/newbility/Breath_of_Death_VII_CN/releases/tag/v1.0.1)
+- [汉化补丁 ZIP](https://github.com/newbility/Breath_of_Death_VII_CN/releases/download/v1.0.1/BOD7_zh-Hans_1.0.1_Steam_25887.zip)
+- [SHA-256 校验文件](https://github.com/newbility/Breath_of_Death_VII_CN/releases/download/v1.0.1/BOD7_zh-Hans_1.0.1_Steam_25887.zip.sha256)
 
 ## 兼容性与范围
 
 - Steam Windows 原版，App ID **107300**，Build **25887**。安装器通过 21 份原文件的准确大小与 SHA-256 判别版本，未知版本、其他平台及 Reanimated 未验证。
 - 包括剧情文字、选项、主菜单、技能及装备、地图地点、战斗及结算、存档预览、界面图字和开场字幕等已完成部分；开场原片中内嵌英文仍可见，保留原片，并另加中文显示字幕。
 - 字体采用 Fusion Pixel Font 12px 为主，必要位置按已审原版布局处理，保留原字体和游戏数值的必要部分。
-- v1.0.0 沿用已实测的 P258 载荷及原安装器，未重译、未重新编译安装器或更改游戏文件内容。
+- v1.0.1 仅补齐文档、版权声明及发行包装；沿用 v1.0.0 已实测的 P258 载荷及原安装器，未重译、未重新编译安装器或更改游戏文件内容。若已经安装 v1.0.0，无需重新安装。
 
 ## 安装与恢复
 
@@ -46,10 +46,15 @@
 
 ## 下载大小、安装空间及兼容反馈
 
-- v1.0.0 ZIP：424,345 字节（约 414.4 KiB）；原安装器：433,664 字节（约 423.5 KiB）。
+- v1.0.1 ZIP：425,529 字节（约 415.6 KiB）；原安装器：433,664 字节（约 423.5 KiB）。
 - 21 项原始备份合计 42,313,544 字节，35 个汉化目标合计 45,272,860 字节（包括 14 个显示库）；仅按目标/备份文件净增约 45,272,860 字节（约 43.18 MiB），不含事务记录、临时文件及文件系统开销。安装与恢复建议至少预留 128 MiB 可用空间，实际峰值未实机测量。
 - 只支持匹配原始 SHA-256 的 Steam Windows Build 25887。未知、混合、缺失或外部修改版本直接拒绝；没有绕过校验或试探安装入口。升级前先用对应旧安装器恢复并检查原版，若不能验证原文件请停止。
 - 兼容反馈：点击“检查状态”，记下界面状态提示、Steam Build 与失败步骤，可提供去除私人路径或个人信息后的截图。该安装器没有单独导出兼容日志的按钮；不要上传存档、备份原件或私人事务数据。
+
+
+ZIP SHA-256：`B48AF8C2343C2DDE7ED6640530BD77C5E42BB4EFE99A3868679C5D083CC2BEDA`。
+
+上一版 [v1.0.0 正式首发](https://github.com/newbility/Breath_of_Death_VII_CN/releases/tag/v1.0.0) 保留，原 ZIP 424,345 字节及 SHA-256 `1EE6E3CD01684E773BCC5B42D345DD1C31707077F8A3496F1A34F9F6A8ADC45C` 均未变动。v1.0.1 与 v1.0.0 游戏汉化内容及安装器完全相同，仅发行文档修订。已安装旧版，无需重新安装。
 
 ## 版权与免责声明
 
@@ -60,6 +65,4 @@
 
 授权范围：CC BY-NC-SA 4.0 仅适用于本项目原创中文译文（[协议](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans)）；转载请署名、保留来源、限非商业使用并以相同许可共享。Fusion Pixel Font 的实际字体许可为 SIL Open Font License 1.1，原许可证随 ZIP 提供。游戏程序、原始美术、剧情、音频、商标等原作及第三方组件权利不因上述许可改变。非官方安装器未签名，不代表原游戏或字体作者认可本补丁。
 
-详细声明亦见 [DISCLAIMER.md](DISCLAIMER.md)。补丁不含完整原游戏、原始影片、音频或玩家存档。采用必要差分资源及独立显示库。
-
-**版权资料修订说明：** 本页四条声明已按发布规范补齐。已发布的 v1.0.0 ZIP 和校验文件原样保留；包内旧版版权文字未采用此四条完整表述。游戏汉化载荷不变。
+详细声明亦见 [DISCLAIMER.md](DISCLAIMER.md)；包内 README.md 和 COPYRIGHT.md 已同样补齐四条声明。原始影片、音频及完整游戏不随包分发。
